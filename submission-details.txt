@@ -1,0 +1,6 @@
+Course: ITUE301 Advanced Web Development Frameworks
+Practical Examination: Set A — SwiftParcel Courier Booking & Tracking System
+Student Roll Number: 24DCS007
+Batch: BATCH-A
+GitHub Repository: https://github.com/BKrish1213/itue301-exam-24DCS007-A
+Report File: report/24DCS007_SetA_Report.pdf
